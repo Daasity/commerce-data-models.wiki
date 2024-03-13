@@ -1,4 +1,3 @@
-# Unified Order Schema (UOS)
 This section provides a detailed description of the Unified Order Schema (UOS) and defines each table and column in this schema.
 
 ## Entity Relationship Diagram (ERD)
