@@ -1,4 +1,4 @@
-📣 What is the purpose of the Commerce Data Models?
+# 📣 What is the purpose of the Commerce Data Models?
 
 Let's start off with our first release containing our Unified Order Schema (UOS).
 
